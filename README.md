@@ -5,8 +5,8 @@
     <td align="center">
       <a href="https://lkrorg.vercel.app">
         <img
-          src="Screenshot 2026-06-15 171246.png"
-          height="50"
+          src="favicon.png"
+          height="120"
           alt="LKR Org"
         />
       </a>
