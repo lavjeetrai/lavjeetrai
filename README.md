@@ -13,7 +13,7 @@
     </td>
     <td align="center">
       <img
-        src="tenor.gif"
+        src="Screen Recording 2026-07-24 032612.gif"
         height="120"
         alt="LKR Org GIF"
       />
