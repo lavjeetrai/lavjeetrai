@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td align="center">
-      <a href="https://lkrorg.vercel.app">
+      <a href="https://lavlabs.vercel.app">
         <img
           src="favicon.png"
           height="120"
