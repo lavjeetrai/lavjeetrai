@@ -5,7 +5,7 @@
     <td align="center">
       <a href="https://lavlabs.vercel.app">
         <img
-          src="favicon.png"
+          src="loro.jpeg"
           height="120"
           alt="Convertkit"
         />
