@@ -7,7 +7,7 @@
         <img
           src="favicon.png"
           height="120"
-          alt="LKR Org"
+          alt="Convertkit"
         />
       </a>
     </td>
@@ -15,7 +15,7 @@
       <img
         src="Screen Recording 2026-07-24 032612.gif"
         height="120"
-        alt="LKR Org GIF"
+        alt="CONVERTKIT"
       />
     </td>
   </tr>
